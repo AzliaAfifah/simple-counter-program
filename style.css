@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #aaf6e8; 
+}
+
+.neu-card {
+    background: #e2f3f0;
+    padding: 2.5rem;
+    border-radius: 40px;
+    box-shadow: 14px 14px 28px #c2dfd9, -14px -14px 28px #ffffff;
+    width: 360px;
+    text-align: center;
+}
+
+.neu-display {
+    background: #e2f3f0;
+    padding: 10px;
+    border-radius: 24px;
+    box-shadow: inset 6px 6px 12px #c2dfd9, inset -6px -6px 12px #ffffff;
+    margin-bottom: 2rem;
+}
+
+#countLabel {
+    display: block;
+    font-size: 6.5rem;
+    font-family: 'Fredoka One', cursive; 
+    color: #1c6d5f; 
+    user-select: none;
+}
+
+#btnContainer {
+    display: flex;
+    gap: 15px;
+}
+
+.buttons {
+    flex: 1;
+    padding: 18px 0;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #2e9080;
+    background: #e2f3f0;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    box-shadow: 6px 6px 12px #c2dfd9, -6px -6px 12px #ffffff;
+    transition: all 0.25s ease;
+}
+
+.buttons:hover {
+    color: white; 
+    background: #2e9080;
+    box-shadow: 0px 8px 15px rgba(46, 144, 128, 0.3);
+}
+
+.buttons:active {
+    background: #1c6d5f;
+    box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.2);
+    transform: scale(0.96);
+}
